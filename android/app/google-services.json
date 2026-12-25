@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1016022189604",
+    "project_id": "nova-beauty-cd4f7",
+    "storage_bucket": "nova-beauty-cd4f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016022189604:android:fd53e06591384021283ab1",
+        "android_client_info": {
+          "package_name": "com.nova_beauty"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1016022189604-gs55qm0s400pu3qikru8a7dbknijr820.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nova_beauty",
+            "certificate_hash": "61d33be544ca6b204be54d026f8066ffcebd4664"
+          }
+        },
+        {
+          "client_id": "1016022189604-hnqpu57bei0j20q3mjsv2l7rdnvavetp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBj1HqZdYjZEj_XcCBwyPJ4i8L98e0W84A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1016022189604-hnqpu57bei0j20q3mjsv2l7rdnvavetp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
