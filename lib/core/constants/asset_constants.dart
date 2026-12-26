@@ -4,6 +4,7 @@ class AssetConstants {
   static const _images = 'assets/images';
 
   static const logo = '$_images/app_logo.png';
+  static const splashScreen = '$_images/splash_screen.jpg';
   static const banner = '$_images/banner.png';
 
   // Onboarding slides, in Figma order.

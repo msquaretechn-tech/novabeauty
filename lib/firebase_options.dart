@@ -53,10 +53,10 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBj1HqZdYjZEj_XcCBwyPJ4i8L98e0W84A',
-    appId: '1:1016022189604:android:fd53e06591384021283ab1',
-    messagingSenderId: '1016022189604',
-    projectId: 'nova-beauty-cd4f7',
-    storageBucket: 'nova-beauty-cd4f7.firebasestorage.app',
+    apiKey: 'AIzaSyA6gN-vSgOwvTtCT3YXM6lbCiz9i-GlJbE',
+    appId: '1:717602572715:android:1311e9a11019be8133aaee',
+    messagingSenderId: '717602572715',
+    projectId: 'novabeauty-21d99',
+    storageBucket: 'novabeauty-21d99.firebasestorage.app',
   );
 }

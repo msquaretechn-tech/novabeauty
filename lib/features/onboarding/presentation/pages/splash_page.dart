@@ -52,7 +52,7 @@ class _SplashPageState extends State<SplashPage> {
         backgroundColor: AppColors.navyDeep,
         body: SizedBox.expand(
           child: Image.asset(
-            AssetConstants.onboardingScreen2,
+            AssetConstants.splashScreen,
             fit: BoxFit.cover,
             alignment: Alignment.center,
           ),

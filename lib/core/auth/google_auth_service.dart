@@ -27,7 +27,7 @@ class GoogleAuthService {
   /// `android/app/google-services.json`). Required by `google_sign_in` v7 on
   /// Android to return an `idToken` for backend verification.
   static const String defaultServerClientId =
-      '1016022189604-hnqpu57bei0j20q3mjsv2l7rdnvavetp.apps.googleusercontent.com';
+      '717602572715-ot252eqti8govl48eu6q71591e5gauub.apps.googleusercontent.com';
 
   String? serverClientId;
 

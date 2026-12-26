@@ -382,7 +382,7 @@ class NotificationService {
       importance: Importance.high,
       priority: Priority.high,
       icon: 'ic_stat_novabeauty',
-      color: const Color(0xFF293356),
+      color: const Color(0xFF00123A),
       largeIcon:
           largeIcon ?? const DrawableResourceAndroidBitmap('@mipmap/ic_launcher'),
       styleInformation: bigPictureStyle,
